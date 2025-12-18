@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex | Marca Personal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #ff3c00, #ff9500);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1c1c1c;
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    h2 {
+      color: #ff9500;
+      margin-bottom: 15px;
+    }
+    a.button {
+      display: inline-block;
+      background: #ff3c00;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a.button:hover {
+      background: #ff9500;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #111;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>  <header>
+    <h1>Alex</h1>
+    <p>Disciplina • Negocios • Transformación personal</p>
+    <a class="button" href="https://wa.me/51999999999" target="_blank">Contáctame por WhatsApp</a>
+  </header>  <section>
+    <div class="card">
+      <h2>¿Quién soy?</h2>
+      <p>Soy Alex, trabajo desde cero construyendo disciplina, negocios y marca personal. Comparto mi proceso real para ayudar a otros a crecer física, mental y económicamente.</p>
+    </div><div class="card">
+  <h2>¿Qué hago?</h2>
+  <p>✔️ Producción y venta de trapo industrial<br />
+     ✔️ Creación de contenido en redes<br />
+     ✔️ Desarrollo personal y mentalidad de crecimiento</p>
+</div>
+
+<div class="card">
+  <h2>Mi enfoque</h2>
+  <p>No vendo humo. Muestro el proceso, la constancia y el trabajo diario. Resultados reales, paso a paso.</p>
+</div>
+
+  </section>  <footer>
+    © 2025 Alex | Marca Personal
+  </footer></body>
+</html>
